@@ -1,0 +1,16 @@
+#count-down {
+    color: rgb(68, 68, 199);
+    padding: 10px;
+}
+
+/*
+#cards{
+    display: none;
+}
+    */
+.list-group-item {
+    background: transparent;
+}
+img {
+    max-width: 100%;
+}
